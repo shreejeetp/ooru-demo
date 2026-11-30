@@ -1,0 +1,587 @@
+{
+  "version": 1,
+  "language": "kn",
+  "levels": [
+    {
+      "id": "ga_1",
+      "unit_id": "getting_around",
+      "number": 1,
+      "title": "Hello, where?",
+      "description": "Greet people and ask where things are.",
+      "steps": [
+        {
+          "type": "learning",
+          "item_ids": [
+            "ga_namaskara",
+            "ga_elli"
+          ]
+        },
+        {
+          "type": "learning",
+          "item_ids": [
+            "ga_hogi",
+            "ga_banni"
+          ]
+        },
+        {
+          "type": "learning",
+          "item_ids": [
+            "ga_illi",
+            "ga_alli"
+          ]
+        },
+        {
+          "type": "revision",
+          "item_ids": []
+        }
+      ]
+    },
+    {
+      "id": "ga_2",
+      "unit_id": "getting_around",
+      "number": 2,
+      "title": "Left, right, straight",
+      "description": "Give simple directions.",
+      "steps": [
+        {
+          "type": "learning",
+          "item_ids": [
+            "ga_balakke",
+            "ga_edakke"
+          ]
+        },
+        {
+          "type": "learning",
+          "item_ids": [
+            "ga_neravaagi_hogi",
+            "ga_nillisi"
+          ]
+        },
+        {
+          "type": "learning",
+          "item_ids": [
+            "ga_swalpa",
+            "ga_munde"
+          ]
+        },
+        {
+          "type": "revision",
+          "item_ids": []
+        }
+      ]
+    },
+    {
+      "id": "ga_3",
+      "unit_id": "getting_around",
+      "number": 3,
+      "title": "The fare",
+      "description": "Talk about the meter and the price.",
+      "steps": [
+        {
+          "type": "learning",
+          "item_ids": [
+            "ga_eshtu",
+            "ga_meter_haaki"
+          ]
+        },
+        {
+          "type": "learning",
+          "item_ids": [
+            "ga_beda",
+            "ga_saaku"
+          ]
+        },
+        {
+          "type": "learning",
+          "item_ids": [
+            "ga_jaasti",
+            "ga_kammi_maadi"
+          ]
+        },
+        {
+          "type": "revision",
+          "item_ids": []
+        }
+      ]
+    },
+    {
+      "id": "ga_4",
+      "unit_id": "getting_around",
+      "number": 4,
+      "title": "Auto ride",
+      "description": "Take an auto to Majestic with Manju.",
+      "steps": [
+        {
+          "type": "learning",
+          "item_ids": [
+            "ga_majestic_hogbeku",
+            "ga_bartira"
+          ]
+        },
+        {
+          "type": "learning",
+          "item_ids": [
+            "ga_eshtu_aagutte",
+            "ga_illi_nillisi"
+          ]
+        },
+        {
+          "type": "learning",
+          "item_ids": [
+            "ga_chillare_ide",
+            "ga_dhanyavaadagalu"
+          ]
+        },
+        {
+          "type": "revision",
+          "item_ids": []
+        },
+        {
+          "type": "roleplay",
+          "item_ids": []
+        }
+      ],
+      "roleplay": {
+        "character_id": "auto_driver_manju",
+        "character_name": "Manju",
+        "character_role": "Auto driver",
+        "scene": "You're at an auto stand outside Cubbon Park. You need to get to Majestic bus station.",
+        "reprompt": {
+          "script": "ಏನು? ಇನ್ನೊಂದ್ಸಲ ಹೇಳಿ.",
+          "transliteration": "enu? innondsala heli.",
+          "translation": "What? Say that again."
+        },
+        "turns": [
+          {
+            "id": "rp_ga_1",
+            "line": {
+              "script": "ಎಲ್ಲಿಗೆ ಹೋಗಬೇಕು ಸಾರ್?",
+              "transliteration": "ellige hogbeku saar?",
+              "translation": "Where to, sir?"
+            },
+            "goal": "Tell him you need to go to Majestic",
+            "expected_item_ids": [
+              "ga_majestic_hogbeku"
+            ],
+            "accept": [
+              "hogbeku"
+            ]
+          },
+          {
+            "id": "rp_ga_2",
+            "line": {
+              "script": "ನೂರು ರೂಪಾಯಿ ಆಗುತ್ತೆ.",
+              "transliteration": "nooru rupaayi aagutte.",
+              "translation": "It'll be a hundred rupees."
+            },
+            "goal": "Ask for the meter, or say it's too much",
+            "expected_item_ids": [
+              "ga_meter_haaki",
+              "ga_jaasti"
+            ],
+            "accept": [
+              "meter haaki",
+              "jaasti",
+              "kammi maadi"
+            ]
+          },
+          {
+            "id": "rp_ga_3",
+            "line": {
+              "script": "ಬಂತು ಸಾರ್, ಮೆಜೆಸ್ಟಿಕ್.",
+              "transliteration": "banthu saar, majestic.",
+              "translation": "Here we are — Majestic."
+            },
+            "goal": "Ask him to stop here",
+            "expected_item_ids": [
+              "ga_illi_nillisi"
+            ],
+            "accept": [
+              "nillisi"
+            ]
+          },
+          {
+            "id": "rp_ga_4",
+            "line": {
+              "script": "ಎಂಬತ್ತು ರೂಪಾಯಿ.",
+              "transliteration": "embattu rupaayi.",
+              "translation": "Eighty rupees."
+            },
+            "goal": "Pay and thank him",
+            "expected_item_ids": [
+              "ga_dhanyavaadagalu",
+              "ga_chillare_ide"
+            ],
+            "accept": [
+              "dhanyavaadagalu",
+              "chillare ide"
+            ]
+          }
+        ],
+        "surprise": {
+          "id": "rp_ga_surprise",
+          "line": {
+            "script": "ಮೀಟರ್ ಕೆಟ್ಟೋಗಿದೆ ಸಾರ್.",
+            "transliteration": "meter kettogide saar.",
+            "translation": "The meter's broken, sir."
+          },
+          "goal": "Surprise! Haggle: ask him to make it less",
+          "expected_item_ids": [
+            "ga_kammi_maadi"
+          ],
+          "accept": [
+            "kammi maadi",
+            "beda",
+            "jaasti"
+          ]
+        },
+        "surprise_after": 2
+      }
+    },
+    {
+      "id": "sh_1",
+      "unit_id": "shopping",
+      "number": 1,
+      "title": "Hello at the stall",
+      "description": "Greet the vendor and say what you want.",
+      "steps": [
+        {
+          "type": "learning",
+          "item_ids": [
+            "sh_chennagiddira",
+            "sh_chennagiddini"
+          ]
+        },
+        {
+          "type": "learning",
+          "item_ids": [
+            "sh_idu",
+            "sh_adu"
+          ]
+        },
+        {
+          "type": "learning",
+          "item_ids": [
+            "sh_beku",
+            "sh_kodi"
+          ]
+        },
+        {
+          "type": "revision",
+          "item_ids": []
+        }
+      ]
+    },
+    {
+      "id": "sh_2",
+      "unit_id": "shopping",
+      "number": 2,
+      "title": "Vegetables",
+      "description": "Name everyday vegetables and amounts.",
+      "steps": [
+        {
+          "type": "learning",
+          "item_ids": [
+            "sh_eerulli",
+            "sh_aalugadde"
+          ]
+        },
+        {
+          "type": "learning",
+          "item_ids": [
+            "sh_kottambari_soppu",
+            "sh_menasinakaayi"
+          ]
+        },
+        {
+          "type": "learning",
+          "item_ids": [
+            "sh_ondu_kilo",
+            "sh_ardha_kilo"
+          ]
+        },
+        {
+          "type": "revision",
+          "item_ids": []
+        }
+      ]
+    },
+    {
+      "id": "sh_3",
+      "unit_id": "shopping",
+      "number": 3,
+      "title": "Prices",
+      "description": "Ask prices and talk about quality.",
+      "steps": [
+        {
+          "type": "learning",
+          "item_ids": [
+            "sh_bele_eshtu",
+            "sh_thumba"
+          ]
+        },
+        {
+          "type": "learning",
+          "item_ids": [
+            "sh_thaaja",
+            "sh_chennagide"
+          ]
+        },
+        {
+          "type": "learning",
+          "item_ids": [
+            "sh_hattu_rupaayi",
+            "sh_ippattu_rupaayi"
+          ]
+        },
+        {
+          "type": "revision",
+          "item_ids": []
+        }
+      ]
+    },
+    {
+      "id": "sh_4",
+      "unit_id": "shopping",
+      "number": 4,
+      "title": "Market run",
+      "description": "Buy onions from Lakshmamma.",
+      "steps": [
+        {
+          "type": "learning",
+          "item_ids": [
+            "sh_ondu_kilo_eerulli_kodi",
+            "sh_eshtu_aaytu"
+          ]
+        },
+        {
+          "type": "learning",
+          "item_ids": [
+            "sh_upi_aagutta",
+            "sh_cash_kodtini"
+          ]
+        },
+        {
+          "type": "learning",
+          "item_ids": [
+            "sh_cover_beda",
+            "sh_matte_sigona"
+          ]
+        },
+        {
+          "type": "revision",
+          "item_ids": []
+        },
+        {
+          "type": "roleplay",
+          "item_ids": []
+        }
+      ],
+      "roleplay": {
+        "character_id": "vendor_lakshmamma",
+        "character_name": "Lakshmamma",
+        "character_role": "Vegetable vendor",
+        "scene": "Saturday morning at Malleshwaram market. Lakshmamma's stall has the freshest onions.",
+        "reprompt": {
+          "script": "ಏನಂದ್ರಿ?",
+          "transliteration": "enandri?",
+          "translation": "What did you say?"
+        },
+        "turns": [
+          {
+            "id": "rp_sh_1",
+            "line": {
+              "script": "ಬನ್ನಿ, ಏನು ಬೇಕು?",
+              "transliteration": "banni, enu beku?",
+              "translation": "Come, what do you need?"
+            },
+            "goal": "Ask for a kilo of onions",
+            "expected_item_ids": [
+              "sh_ondu_kilo_eerulli_kodi"
+            ],
+            "accept": [
+              "eerulli kodi",
+              "eerulli beku"
+            ]
+          },
+          {
+            "id": "rp_sh_2",
+            "line": {
+              "script": "ಇನ್ನೇನು ಬೇಕು?",
+              "transliteration": "innenu beku?",
+              "translation": "Anything else?"
+            },
+            "goal": "Ask how much it came to",
+            "expected_item_ids": [
+              "sh_eshtu_aaytu"
+            ],
+            "accept": [
+              "eshtu aaytu",
+              "bele eshtu"
+            ]
+          },
+          {
+            "id": "rp_sh_3",
+            "line": {
+              "script": "ಐವತ್ತು ರೂಪಾಯಿ. ಕವರ್ ಬೇಕಾ?",
+              "transliteration": "aivattu rupaayi. cover beka?",
+              "translation": "Fifty rupees. Need a bag?"
+            },
+            "goal": "Say you don't need a bag",
+            "expected_item_ids": [
+              "sh_cover_beda"
+            ],
+            "accept": [
+              "cover beda",
+              "beda"
+            ]
+          },
+          {
+            "id": "rp_sh_4",
+            "line": {
+              "script": "ಹೇಗೆ ಕೊಡ್ತೀರಾ?",
+              "transliteration": "hege kodtira?",
+              "translation": "How will you pay?"
+            },
+            "goal": "Ask if UPI works",
+            "expected_item_ids": [
+              "sh_upi_aagutta"
+            ],
+            "accept": [
+              "upi aagutta",
+              "cash kodtini"
+            ]
+          },
+          {
+            "id": "rp_sh_5",
+            "line": {
+              "script": "ಥ್ಯಾಂಕ್ಸ್, ಮತ್ತೆ ಬನ್ನಿ!",
+              "transliteration": "thanks, matte banni!",
+              "translation": "Thanks, come again!"
+            },
+            "goal": "Say see you again",
+            "expected_item_ids": [
+              "sh_matte_sigona"
+            ],
+            "accept": [
+              "matte sigona",
+              "sigona"
+            ]
+          }
+        ],
+        "surprise": {
+          "id": "rp_sh_surprise",
+          "line": {
+            "script": "ಅಯ್ಯೋ, ಯುಪಿಐ ಕೆಲಸ ಮಾಡ್ತಿಲ್ಲ!",
+            "transliteration": "ayyo, upi kelsa maadtilla!",
+            "translation": "Oh no, UPI isn't working!"
+          },
+          "goal": "Surprise! Offer to pay cash",
+          "expected_item_ids": [
+            "sh_cash_kodtini"
+          ],
+          "accept": [
+            "cash kodtini"
+          ]
+        },
+        "surprise_after": 4
+      }
+    },
+    {
+      "id": "mg_1",
+      "unit_id": "day_out",
+      "number": 1,
+      "title": "A day out",
+      "description": "Tell your neighbour about your day.",
+      "steps": [
+        {
+          "type": "learning",
+          "item_ids": [
+            "mg_naanu",
+            "mg_neevu"
+          ]
+        },
+        {
+          "type": "learning",
+          "item_ids": [
+            "mg_hode",
+            "mg_thagonde"
+          ]
+        },
+        {
+          "type": "learning",
+          "item_ids": [
+            "mg_ivattu",
+            "mg_naale"
+          ]
+        },
+        {
+          "type": "revision",
+          "item_ids": []
+        },
+        {
+          "type": "roleplay",
+          "item_ids": []
+        }
+      ],
+      "roleplay": {
+        "character_id": "neighbour_ravi",
+        "character_name": "Ravi",
+        "character_role": "Your neighbour",
+        "scene": "Evening. You bump into Ravi by the gate after your day out.",
+        "reprompt": {
+          "script": "ಹಾಂ?",
+          "transliteration": "haan?",
+          "translation": "Hm?"
+        },
+        "turns": [
+          {
+            "id": "rp_mg_1",
+            "line": {
+              "script": "ಇವತ್ತು ಎಲ್ಲಿಗೆ ಹೋಗಿದ್ರಿ?",
+              "transliteration": "ivattu ellige hogidri?",
+              "translation": "Where did you go today?"
+            },
+            "goal": "Say where you went",
+            "expected_item_ids": [
+              "mg_hode"
+            ],
+            "accept": [
+              "hode"
+            ]
+          },
+          {
+            "id": "rp_mg_2",
+            "line": {
+              "script": "ಏನು ತಗೊಂಡ್ರಿ?",
+              "transliteration": "enu thagondri?",
+              "translation": "What did you buy?"
+            },
+            "goal": "Say what you bought",
+            "expected_item_ids": [
+              "mg_thagonde"
+            ],
+            "accept": [
+              "thagonde"
+            ]
+          },
+          {
+            "id": "rp_mg_3",
+            "line": {
+              "script": "ನಾಳೆ ಸಿಗೋಣ್ವಾ?",
+              "transliteration": "naale sigonva?",
+              "translation": "Shall we meet tomorrow?"
+            },
+            "goal": "Agree to meet tomorrow",
+            "expected_item_ids": [
+              "sh_matte_sigona"
+            ],
+            "accept": [
+              "sigona"
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

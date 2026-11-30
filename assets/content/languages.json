@@ -1,0 +1,52 @@
+{
+  "learning_languages": [
+    {
+      "code": "kn",
+      "name": "Kannada",
+      "native_name": "ಕನ್ನಡ",
+      "city": "Bengaluru",
+      "tts_locale": "kn-IN",
+      "available": true
+    },
+    {
+      "code": "mr",
+      "name": "Marathi",
+      "native_name": "मराठी",
+      "city": "Pune",
+      "tts_locale": "mr-IN",
+      "available": false
+    },
+    {
+      "code": "ta",
+      "name": "Tamil",
+      "native_name": "தமிழ்",
+      "city": "Chennai",
+      "tts_locale": "ta-IN",
+      "available": false
+    },
+    {
+      "code": "te",
+      "name": "Telugu",
+      "native_name": "తెలుగు",
+      "city": "Hyderabad",
+      "tts_locale": "te-IN",
+      "available": false
+    }
+  ],
+  "explanation_languages": [
+    {
+      "code": "en",
+      "name": "English",
+      "native_name": "English",
+      "tts_locale": "en-IN",
+      "available": true
+    },
+    {
+      "code": "hi",
+      "name": "Hindi",
+      "native_name": "हिन्दी",
+      "tts_locale": "hi-IN",
+      "available": true
+    }
+  ]
+}

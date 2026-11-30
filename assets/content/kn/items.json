@@ -1,0 +1,701 @@
+{
+  "version": 1,
+  "language": "kn",
+  "items": [
+    {
+      "id": "ga_namaskara",
+      "script": "ನಮಸ್ಕಾರ",
+      "transliteration": "namaskaara",
+      "meaning": "hello",
+      "meaning_hi": "नमस्ते",
+      "glossary": "'Namaskaara' is the respectful hello. Use it with anyone older or anyone you don't know.",
+      "accept": [
+        "namaskara"
+      ],
+      "hint": "Like 'namaste', but ends in '-kaara'.",
+      "audio_ref": "kn/ga_namaskara.mp3"
+    },
+    {
+      "id": "ga_elli",
+      "script": "ಎಲ್ಲಿ",
+      "transliteration": "elli",
+      "meaning": "where",
+      "meaning_hi": "कहाँ",
+      "glossary": "'Elli' means where. Put it at the end: 'bus stop elli?' is 'where's the bus stop?'",
+      "accept": [],
+      "hint": "It rhymes with 'Delhi'.",
+      "audio_ref": "kn/ga_elli.mp3"
+    },
+    {
+      "id": "ga_hogi",
+      "script": "ಹೋಗಿ",
+      "transliteration": "hogi",
+      "meaning": "go (polite)",
+      "meaning_hi": "जाइए",
+      "glossary": "'Hogi' is the polite 'please go'. 'Hogu' is the casual form.",
+      "accept": [],
+      "hint": "Starts with 'ho…'.",
+      "audio_ref": "kn/ga_hogi.mp3"
+    },
+    {
+      "id": "ga_banni",
+      "script": "ಬನ್ನಿ",
+      "transliteration": "banni",
+      "meaning": "come (polite)",
+      "meaning_hi": "आइए",
+      "glossary": "'Banni' is the polite 'please come'. Shopkeepers say it to welcome you.",
+      "accept": [
+        "bani"
+      ],
+      "hint": "Starts with 'ba…' and has a double 'n'.",
+      "audio_ref": "kn/ga_banni.mp3"
+    },
+    {
+      "id": "ga_illi",
+      "script": "ಇಲ್ಲಿ",
+      "transliteration": "illi",
+      "meaning": "here",
+      "meaning_hi": "यहाँ",
+      "glossary": "'Illi' is here, 'alli' is there. Easy pair.",
+      "accept": [],
+      "hint": "Sounds like 'illy'.",
+      "audio_ref": "kn/ga_illi.mp3"
+    },
+    {
+      "id": "ga_alli",
+      "script": "ಅಲ್ಲಿ",
+      "transliteration": "alli",
+      "meaning": "there",
+      "meaning_hi": "वहाँ",
+      "glossary": "'Alli' is there. Point while you say it.",
+      "accept": [
+        "ali"
+      ],
+      "hint": "Sounds like 'ally'.",
+      "audio_ref": "kn/ga_alli.mp3"
+    },
+    {
+      "id": "ga_balakke",
+      "script": "ಬಲಕ್ಕೆ",
+      "transliteration": "balakke",
+      "meaning": "to the right",
+      "meaning_hi": "दाईं ओर",
+      "glossary": "'Bala' means right, and '-kke' means 'towards'. So 'balakke' is 'towards the right'.",
+      "accept": [
+        "balakke hogi"
+      ],
+      "hint": "'Bala' is right — it starts with 'bal…'.",
+      "audio_ref": "kn/ga_balakke.mp3"
+    },
+    {
+      "id": "ga_edakke",
+      "script": "ಎಡಕ್ಕೆ",
+      "transliteration": "edakke",
+      "meaning": "to the left",
+      "meaning_hi": "बाईं ओर",
+      "glossary": "'Eda' means left, plus '-kke' for 'towards'.",
+      "accept": [
+        "edakke hogi"
+      ],
+      "hint": "'Eda' is left — it starts with 'ed…'.",
+      "audio_ref": "kn/ga_edakke.mp3"
+    },
+    {
+      "id": "ga_neravaagi_hogi",
+      "script": "ನೇರವಾಗಿ ಹೋಗಿ",
+      "transliteration": "neravaagi hogi",
+      "meaning": "go straight",
+      "meaning_hi": "सीधे जाइए",
+      "glossary": "'Nera' means straight; 'neravaagi' is 'straight ahead'. People often shorten it to 'nera hogi'.",
+      "accept": [
+        "nera hogi",
+        "neravagi hogi"
+      ],
+      "hint": "Starts with 'nera…', then 'hogi'.",
+      "audio_ref": "kn/ga_neravaagi_hogi.mp3"
+    },
+    {
+      "id": "ga_nillisi",
+      "script": "ನಿಲ್ಲಿಸಿ",
+      "transliteration": "nillisi",
+      "meaning": "stop (please)",
+      "meaning_hi": "रोकिए",
+      "glossary": "'Nillisi' is the polite 'please stop' — perfect for autos and cabs.",
+      "accept": [
+        "nilsi"
+      ],
+      "hint": "Starts with 'nil…'.",
+      "audio_ref": "kn/ga_nillisi.mp3"
+    },
+    {
+      "id": "ga_swalpa",
+      "script": "ಸ್ವಲ್ಪ",
+      "transliteration": "swalpa",
+      "meaning": "a little",
+      "meaning_hi": "थोड़ा",
+      "glossary": "'Swalpa' means a little. 'Swalpa swalpa Kannada gottu' — I know a little Kannada!",
+      "accept": [
+        "svalpa"
+      ],
+      "hint": "Starts with 'swal…'.",
+      "audio_ref": "kn/ga_swalpa.mp3"
+    },
+    {
+      "id": "ga_munde",
+      "script": "ಮುಂದೆ",
+      "transliteration": "munde",
+      "meaning": "ahead / in front",
+      "meaning_hi": "आगे",
+      "glossary": "'Munde' means ahead. 'Swalpa munde' is 'a little further'.",
+      "accept": [
+        "mundhe"
+      ],
+      "hint": "Starts with 'mun…'.",
+      "audio_ref": "kn/ga_munde.mp3"
+    },
+    {
+      "id": "ga_eshtu",
+      "script": "ಎಷ್ಟು",
+      "transliteration": "eshtu",
+      "meaning": "how much",
+      "meaning_hi": "कितना",
+      "glossary": "'Eshtu' asks how much or how many.",
+      "accept": [
+        "estu"
+      ],
+      "hint": "Starts with 'esh…'.",
+      "audio_ref": "kn/ga_eshtu.mp3"
+    },
+    {
+      "id": "ga_meter_haaki",
+      "script": "ಮೀಟರ್ ಹಾಕಿ",
+      "transliteration": "meter haaki",
+      "meaning": "put the meter on",
+      "meaning_hi": "मीटर लगाइए",
+      "glossary": "'Haaki' means 'put'. 'Meter haaki' is what you say to an auto driver.",
+      "accept": [
+        "meter haki"
+      ],
+      "hint": "'Meter', then 'haa…'.",
+      "audio_ref": "kn/ga_meter_haaki.mp3"
+    },
+    {
+      "id": "ga_beda",
+      "script": "ಬೇಡ",
+      "transliteration": "beda",
+      "meaning": "don't want / no need",
+      "meaning_hi": "नहीं चाहिए",
+      "glossary": "'Beda' is 'I don't want it'. 'Beku' is the opposite: 'I want it'.",
+      "accept": [
+        "bedaa"
+      ],
+      "hint": "Opposite of 'beku'. Starts with 'be…'.",
+      "audio_ref": "kn/ga_beda.mp3"
+    },
+    {
+      "id": "ga_saaku",
+      "script": "ಸಾಕು",
+      "transliteration": "saaku",
+      "meaning": "enough",
+      "meaning_hi": "बस",
+      "glossary": "'Saaku' means enough — 'that's enough, thanks'.",
+      "accept": [
+        "saku"
+      ],
+      "hint": "Starts with 'saa…'.",
+      "audio_ref": "kn/ga_saaku.mp3"
+    },
+    {
+      "id": "ga_jaasti",
+      "script": "ಜಾಸ್ತಿ",
+      "transliteration": "jaasti",
+      "meaning": "too much / more",
+      "meaning_hi": "ज़्यादा",
+      "glossary": "'Jaasti' means too much. Say it when a fare is too high.",
+      "accept": [
+        "jasti",
+        "thumba jaasti"
+      ],
+      "hint": "Sounds a bit like 'just-y'.",
+      "audio_ref": "kn/ga_jaasti.mp3"
+    },
+    {
+      "id": "ga_kammi_maadi",
+      "script": "ಕಮ್ಮಿ ಮಾಡಿ",
+      "transliteration": "kammi maadi",
+      "meaning": "make it less",
+      "meaning_hi": "कम कीजिए",
+      "glossary": "'Kammi' is less and 'maadi' is 'please do'. Together: 'please reduce it'.",
+      "accept": [
+        "kammi madi",
+        "swalpa kammi maadi"
+      ],
+      "hint": "'Kammi' (less), then 'maadi'.",
+      "audio_ref": "kn/ga_kammi_maadi.mp3"
+    },
+    {
+      "id": "ga_majestic_hogbeku",
+      "script": "ಮೆಜೆಸ್ಟಿಕ್‌ಗೆ ಹೋಗಬೇಕು",
+      "transliteration": "majestic ge hogbeku",
+      "meaning": "I need to go to Majestic",
+      "meaning_hi": "मुझे मैजेस्टिक जाना है",
+      "glossary": "'-ge' means 'to', and 'hogbeku' is 'need to go'. Swap Majestic for any place.",
+      "accept": [
+        "majestic hogbeku",
+        "majestic ge hogabeku"
+      ],
+      "hint": "Place name + 'ge', then 'hog-beku'.",
+      "audio_ref": "kn/ga_majestic_hogbeku.mp3"
+    },
+    {
+      "id": "ga_bartira",
+      "script": "ಬರ್ತೀರಾ?",
+      "transliteration": "bartira?",
+      "meaning": "will you come?",
+      "meaning_hi": "चलेंगे?",
+      "glossary": "'Bartira?' asks an auto driver 'will you come?' — the first thing you ask at an auto stand.",
+      "accept": [
+        "barthira",
+        "bartheera"
+      ],
+      "hint": "Starts with 'bar…' and ends like a question.",
+      "audio_ref": "kn/ga_bartira.mp3"
+    },
+    {
+      "id": "ga_eshtu_aagutte",
+      "script": "ಎಷ್ಟು ಆಗುತ್ತೆ?",
+      "transliteration": "eshtu aagutte?",
+      "meaning": "how much will it be?",
+      "meaning_hi": "कितना होगा?",
+      "glossary": "'Eshtu' is how much, 'aagutte' is 'will it be'.",
+      "accept": [
+        "eshtu agutte",
+        "eshtu aagatte"
+      ],
+      "hint": "'Eshtu' then 'aa-gut-te'.",
+      "audio_ref": "kn/ga_eshtu_aagutte.mp3"
+    },
+    {
+      "id": "ga_illi_nillisi",
+      "script": "ಇಲ್ಲಿ ನಿಲ್ಲಿಸಿ",
+      "transliteration": "illi nillisi",
+      "meaning": "stop here",
+      "meaning_hi": "यहाँ रोकिए",
+      "glossary": "'Illi' (here) + 'nillisi' (please stop).",
+      "accept": [
+        "illi nilsi"
+      ],
+      "hint": "'Here' + 'stop'.",
+      "audio_ref": "kn/ga_illi_nillisi.mp3"
+    },
+    {
+      "id": "ga_chillare_ide",
+      "script": "ಚಿಲ್ಲರೆ ಇದೆ",
+      "transliteration": "chillare ide",
+      "meaning": "I have change",
+      "meaning_hi": "छुट्टे हैं",
+      "glossary": "'Chillare' is small change; 'ide' means 'there is'.",
+      "accept": [
+        "chillare ide saar"
+      ],
+      "hint": "Starts with 'chill…'.",
+      "audio_ref": "kn/ga_chillare_ide.mp3"
+    },
+    {
+      "id": "ga_dhanyavaadagalu",
+      "script": "ಧನ್ಯವಾದಗಳು",
+      "transliteration": "dhanyavaadagalu",
+      "meaning": "thank you",
+      "meaning_hi": "धन्यवाद",
+      "glossary": "'Dhanyavaadagalu' is a formal thank you. Many people just say 'thanks' too.",
+      "accept": [
+        "dhanyavadagalu",
+        "dhanyavaada"
+      ],
+      "hint": "Like 'dhanyavaad' plus '-agalu'.",
+      "audio_ref": "kn/ga_dhanyavaadagalu.mp3"
+    },
+    {
+      "id": "sh_chennagiddira",
+      "script": "ಚೆನ್ನಾಗಿದ್ದೀರಾ?",
+      "transliteration": "chennagiddira?",
+      "meaning": "how are you?",
+      "meaning_hi": "कैसे हैं आप?",
+      "glossary": "'Chennagi' means well; 'chennagiddira?' is 'are you well?'",
+      "accept": [
+        "chennagidira"
+      ],
+      "hint": "Starts with 'chenna…'.",
+      "audio_ref": "kn/sh_chennagiddira.mp3"
+    },
+    {
+      "id": "sh_chennagiddini",
+      "script": "ಚೆನ್ನಾಗಿದ್ದೀನಿ",
+      "transliteration": "chennagiddini",
+      "meaning": "I'm fine",
+      "meaning_hi": "मैं ठीक हूँ",
+      "glossary": "Reply to 'chennagiddira?' with 'chennagiddini' — I'm well.",
+      "accept": [
+        "chennagidini"
+      ],
+      "hint": "Same start as the question, ends in '-ini'.",
+      "audio_ref": "kn/sh_chennagiddini.mp3"
+    },
+    {
+      "id": "sh_idu",
+      "script": "ಇದು",
+      "transliteration": "idu",
+      "meaning": "this",
+      "meaning_hi": "यह",
+      "glossary": "'Idu' is this, 'adu' is that. Point at the vegetable!",
+      "accept": [],
+      "hint": "Short: 'i-du'.",
+      "audio_ref": "kn/sh_idu.mp3"
+    },
+    {
+      "id": "sh_adu",
+      "script": "ಅದು",
+      "transliteration": "adu",
+      "meaning": "that",
+      "meaning_hi": "वह",
+      "glossary": "'Adu' is that — for things further away.",
+      "accept": [],
+      "hint": "Short: 'a-du'.",
+      "audio_ref": "kn/sh_adu.mp3"
+    },
+    {
+      "id": "sh_beku",
+      "script": "ಬೇಕು",
+      "transliteration": "beku",
+      "meaning": "want / need",
+      "meaning_hi": "चाहिए",
+      "glossary": "'Beku' means 'I want' or 'I need'. 'Idu beku' — I want this.",
+      "accept": [],
+      "hint": "Opposite of 'beda'.",
+      "audio_ref": "kn/sh_beku.mp3"
+    },
+    {
+      "id": "sh_kodi",
+      "script": "ಕೊಡಿ",
+      "transliteration": "kodi",
+      "meaning": "give (please)",
+      "meaning_hi": "दीजिए",
+      "glossary": "'Kodi' is the polite 'please give'. 'Idu kodi' — please give me this.",
+      "accept": [],
+      "hint": "Starts with 'ko…'.",
+      "audio_ref": "kn/sh_kodi.mp3"
+    },
+    {
+      "id": "sh_eerulli",
+      "script": "ಈರುಳ್ಳಿ",
+      "transliteration": "eerulli",
+      "meaning": "onion",
+      "meaning_hi": "प्याज़",
+      "glossary": "'Eerulli' is onion. A daily-shopping essential.",
+      "accept": [
+        "erulli",
+        "irulli"
+      ],
+      "hint": "Starts with a long 'ee…'.",
+      "audio_ref": "kn/sh_eerulli.mp3"
+    },
+    {
+      "id": "sh_aalugadde",
+      "script": "ಆಲೂಗಡ್ಡೆ",
+      "transliteration": "aalugadde",
+      "meaning": "potato",
+      "meaning_hi": "आलू",
+      "glossary": "'Aalu' is potato, 'gadde' means tuber.",
+      "accept": [
+        "alugadde"
+      ],
+      "hint": "'Aalu' + 'gadde'.",
+      "audio_ref": "kn/sh_aalugadde.mp3"
+    },
+    {
+      "id": "sh_kottambari_soppu",
+      "script": "ಕೊತ್ತಂಬರಿ ಸೊಪ್ಪು",
+      "transliteration": "kottambari soppu",
+      "meaning": "coriander leaves",
+      "meaning_hi": "धनिया",
+      "glossary": "'Soppu' means leafy greens. Vendors often throw in coriander for free if you ask nicely!",
+      "accept": [
+        "kothambari soppu",
+        "kottambari"
+      ],
+      "hint": "Ends with 'soppu' — greens.",
+      "audio_ref": "kn/sh_kottambari_soppu.mp3"
+    },
+    {
+      "id": "sh_menasinakaayi",
+      "script": "ಮೆಣಸಿನಕಾಯಿ",
+      "transliteration": "menasinakaayi",
+      "meaning": "green chilli",
+      "meaning_hi": "हरी मिर्च",
+      "glossary": "'Menasu' is pepper; 'menasinakaayi' is chilli.",
+      "accept": [
+        "menasinakayi"
+      ],
+      "hint": "Starts with 'mena…'.",
+      "audio_ref": "kn/sh_menasinakaayi.mp3"
+    },
+    {
+      "id": "sh_ondu_kilo",
+      "script": "ಒಂದು ಕಿಲೋ",
+      "transliteration": "ondu kilo",
+      "meaning": "one kilo",
+      "meaning_hi": "एक किलो",
+      "glossary": "'Ondu' is one.",
+      "accept": [],
+      "hint": "'Ondu' (one) + kilo.",
+      "audio_ref": "kn/sh_ondu_kilo.mp3"
+    },
+    {
+      "id": "sh_ardha_kilo",
+      "script": "ಅರ್ಧ ಕಿಲೋ",
+      "transliteration": "ardha kilo",
+      "meaning": "half a kilo",
+      "meaning_hi": "आधा किलो",
+      "glossary": "'Ardha' means half — like 'aadha' in Hindi.",
+      "accept": [],
+      "hint": "'Ardha' (half) + kilo.",
+      "audio_ref": "kn/sh_ardha_kilo.mp3"
+    },
+    {
+      "id": "sh_bele_eshtu",
+      "script": "ಬೆಲೆ ಎಷ್ಟು?",
+      "transliteration": "bele eshtu?",
+      "meaning": "what's the price?",
+      "meaning_hi": "कीमत क्या है?",
+      "glossary": "'Bele' means price; 'eshtu' is how much.",
+      "accept": [],
+      "hint": "'Bele' then 'eshtu'.",
+      "audio_ref": "kn/sh_bele_eshtu.mp3"
+    },
+    {
+      "id": "sh_thumba",
+      "script": "ತುಂಬಾ",
+      "transliteration": "thumba",
+      "meaning": "very / a lot",
+      "meaning_hi": "बहुत",
+      "glossary": "'Thumba' means very. 'Thumba chennagide' — very good!",
+      "accept": [
+        "tumba"
+      ],
+      "hint": "Starts with 'thum…'.",
+      "audio_ref": "kn/sh_thumba.mp3"
+    },
+    {
+      "id": "sh_thaaja",
+      "script": "ತಾಜಾ",
+      "transliteration": "thaaja",
+      "meaning": "fresh",
+      "meaning_hi": "ताज़ा",
+      "glossary": "'Thaaja' is fresh — same as 'taaza'.",
+      "accept": [
+        "taja",
+        "thaja"
+      ],
+      "hint": "Like 'taaza'.",
+      "audio_ref": "kn/sh_thaaja.mp3"
+    },
+    {
+      "id": "sh_chennagide",
+      "script": "ಚೆನ್ನಾಗಿದೆ",
+      "transliteration": "chennagide",
+      "meaning": "it's good",
+      "meaning_hi": "अच्छा है",
+      "glossary": "'Chennagide' — it's good. Use it for food, places, anything.",
+      "accept": [
+        "chennagidhe"
+      ],
+      "hint": "Starts with 'chenna…', ends in '-ide'.",
+      "audio_ref": "kn/sh_chennagide.mp3"
+    },
+    {
+      "id": "sh_hattu_rupaayi",
+      "script": "ಹತ್ತು ರೂಪಾಯಿ",
+      "transliteration": "hattu rupaayi",
+      "meaning": "ten rupees",
+      "meaning_hi": "दस रुपये",
+      "glossary": "'Hattu' is ten.",
+      "accept": [
+        "hattu rupayi"
+      ],
+      "hint": "'Hattu' (ten) + rupaayi.",
+      "audio_ref": "kn/sh_hattu_rupaayi.mp3"
+    },
+    {
+      "id": "sh_ippattu_rupaayi",
+      "script": "ಇಪ್ಪತ್ತು ರೂಪಾಯಿ",
+      "transliteration": "ippattu rupaayi",
+      "meaning": "twenty rupees",
+      "meaning_hi": "बीस रुपये",
+      "glossary": "'Ippattu' is twenty.",
+      "accept": [
+        "ippattu rupayi"
+      ],
+      "hint": "'Ippattu' (twenty) + rupaayi.",
+      "audio_ref": "kn/sh_ippattu_rupaayi.mp3"
+    },
+    {
+      "id": "sh_ondu_kilo_eerulli_kodi",
+      "script": "ಒಂದು ಕಿಲೋ ಈರುಳ್ಳಿ ಕೊಡಿ",
+      "transliteration": "ondu kilo eerulli kodi",
+      "meaning": "please give me one kilo of onions",
+      "meaning_hi": "एक किलो प्याज़ दीजिए",
+      "glossary": "Amount + item + 'kodi'. Swap in any vegetable.",
+      "accept": [
+        "eerulli kodi",
+        "ondu kilo erulli kodi"
+      ],
+      "hint": "Amount, vegetable, then 'kodi'.",
+      "audio_ref": "kn/sh_ondu_kilo_eerulli_kodi.mp3"
+    },
+    {
+      "id": "sh_eshtu_aaytu",
+      "script": "ಎಷ್ಟು ಆಯ್ತು?",
+      "transliteration": "eshtu aaytu?",
+      "meaning": "how much did it come to?",
+      "meaning_hi": "कितना हुआ?",
+      "glossary": "'Aaytu' means 'it became'. Ask this when you're done shopping.",
+      "accept": [
+        "eshtu aytu",
+        "eshtaaytu"
+      ],
+      "hint": "'Eshtu' then 'aaytu'.",
+      "audio_ref": "kn/sh_eshtu_aaytu.mp3"
+    },
+    {
+      "id": "sh_upi_aagutta",
+      "script": "ಯುಪಿಐ ಆಗುತ್ತಾ?",
+      "transliteration": "upi aagutta?",
+      "meaning": "does UPI work?",
+      "meaning_hi": "यूपीआई चलेगा?",
+      "glossary": "'Aagutta?' asks 'will it work?'. UPI is everywhere in Bengaluru.",
+      "accept": [
+        "upi agutta",
+        "upi aagatta"
+      ],
+      "hint": "'UPI', then 'aa-gut-ta'.",
+      "audio_ref": "kn/sh_upi_aagutta.mp3"
+    },
+    {
+      "id": "sh_cash_kodtini",
+      "script": "ಕ್ಯಾಶ್ ಕೊಡ್ತೀನಿ",
+      "transliteration": "cash kodtini",
+      "meaning": "I'll pay cash",
+      "meaning_hi": "कैश दूँगा",
+      "glossary": "'Kodtini' means 'I will give'.",
+      "accept": [
+        "cash kodthini"
+      ],
+      "hint": "'Cash', then 'kod-tini'.",
+      "audio_ref": "kn/sh_cash_kodtini.mp3"
+    },
+    {
+      "id": "sh_cover_beda",
+      "script": "ಕವರ್ ಬೇಡ",
+      "transliteration": "cover beda",
+      "meaning": "no bag, thanks",
+      "meaning_hi": "थैली नहीं चाहिए",
+      "glossary": "In Bengaluru a plastic bag is a 'cover'. 'Beda' — don't want.",
+      "accept": [
+        "cover bedaa"
+      ],
+      "hint": "'Cover' + 'beda'.",
+      "audio_ref": "kn/sh_cover_beda.mp3"
+    },
+    {
+      "id": "sh_matte_sigona",
+      "script": "ಮತ್ತೆ ಸಿಗೋಣ",
+      "transliteration": "matte sigona",
+      "meaning": "see you again",
+      "meaning_hi": "फिर मिलेंगे",
+      "glossary": "'Matte' is again; 'sigona' is 'let's meet'.",
+      "accept": [
+        "mathe sigona"
+      ],
+      "hint": "'Matte' (again) + 'sigona'.",
+      "audio_ref": "kn/sh_matte_sigona.mp3"
+    },
+    {
+      "id": "mg_naanu",
+      "script": "ನಾನು",
+      "transliteration": "naanu",
+      "meaning": "I",
+      "meaning_hi": "मैं",
+      "glossary": "'Naanu' is I. 'Naanu Bengaluru alli iddini' — I'm in Bengaluru.",
+      "accept": [
+        "nanu"
+      ],
+      "hint": "Starts with 'naa…'.",
+      "audio_ref": "kn/mg_naanu.mp3"
+    },
+    {
+      "id": "mg_neevu",
+      "script": "ನೀವು",
+      "transliteration": "neevu",
+      "meaning": "you (polite)",
+      "meaning_hi": "आप",
+      "glossary": "'Neevu' is the respectful you.",
+      "accept": [
+        "nivu"
+      ],
+      "hint": "Starts with 'nee…'.",
+      "audio_ref": "kn/mg_neevu.mp3"
+    },
+    {
+      "id": "mg_hode",
+      "script": "ಹೋದೆ",
+      "transliteration": "hode",
+      "meaning": "I went",
+      "meaning_hi": "मैं गया",
+      "glossary": "Past tense of 'hogu'. 'Market ge hode' — I went to the market.",
+      "accept": [
+        "hodhe"
+      ],
+      "hint": "Like 'hogi', but 'ho-de'.",
+      "audio_ref": "kn/mg_hode.mp3"
+    },
+    {
+      "id": "mg_thagonde",
+      "script": "ತಗೊಂಡೆ",
+      "transliteration": "thagonde",
+      "meaning": "I bought / took",
+      "meaning_hi": "मैंने लिया",
+      "glossary": "'Thagonde' — I took or bought.",
+      "accept": [
+        "tagonde"
+      ],
+      "hint": "Starts with 'tha…'.",
+      "audio_ref": "kn/mg_thagonde.mp3"
+    },
+    {
+      "id": "mg_ivattu",
+      "script": "ಇವತ್ತು",
+      "transliteration": "ivattu",
+      "meaning": "today",
+      "meaning_hi": "आज",
+      "glossary": "'Ivattu' is today.",
+      "accept": [
+        "ivathu"
+      ],
+      "hint": "Starts with 'iva…'.",
+      "audio_ref": "kn/mg_ivattu.mp3"
+    },
+    {
+      "id": "mg_naale",
+      "script": "ನಾಳೆ",
+      "transliteration": "naale",
+      "meaning": "tomorrow",
+      "meaning_hi": "कल",
+      "glossary": "'Naale' is tomorrow.",
+      "accept": [
+        "nale"
+      ],
+      "hint": "Starts with 'naa…'.",
+      "audio_ref": "kn/mg_naale.mp3"
+    }
+  ]
+}

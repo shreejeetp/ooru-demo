@@ -1,0 +1,81 @@
+{
+  "version": 1,
+  "language": "kn",
+  "units": [
+    {
+      "id": "getting_around",
+      "title": "Getting around",
+      "native_title": "ಓಡಾಟ",
+      "description": "Autos, directions and fares.",
+      "icon": "directions",
+      "order": 1,
+      "status": "active",
+      "kind": "standard",
+      "requires": [],
+      "level_ids": [
+        "ga_1",
+        "ga_2",
+        "ga_3",
+        "ga_4"
+      ]
+    },
+    {
+      "id": "shopping",
+      "title": "Shopping",
+      "native_title": "ಶಾಪಿಂಗ್",
+      "description": "Markets, prices and paying.",
+      "icon": "shopping",
+      "order": 2,
+      "status": "active",
+      "kind": "standard",
+      "requires": [],
+      "level_ids": [
+        "sh_1",
+        "sh_2",
+        "sh_3",
+        "sh_4"
+      ]
+    },
+    {
+      "id": "day_out",
+      "title": "A day in Bengaluru",
+      "native_title": "ಬೆಂಗಳೂರಲ್ಲಿ ಒಂದು ದಿನ",
+      "description": "Mix everything you know.",
+      "icon": "merge",
+      "order": 3,
+      "status": "active",
+      "kind": "merge",
+      "requires": [
+        "getting_around",
+        "shopping"
+      ],
+      "level_ids": [
+        "mg_1"
+      ]
+    },
+    {
+      "id": "eating_out",
+      "title": "Eating out",
+      "native_title": "ಹೋಟೆಲ್",
+      "description": "Order at a darshini.",
+      "icon": "food",
+      "order": 4,
+      "status": "locked",
+      "kind": "standard",
+      "requires": [],
+      "level_ids": []
+    },
+    {
+      "id": "small_talk",
+      "title": "Small talk",
+      "native_title": "ಹರಟೆ",
+      "description": "Chat with neighbours.",
+      "icon": "chat",
+      "order": 5,
+      "status": "locked",
+      "kind": "standard",
+      "requires": [],
+      "level_ids": []
+    }
+  ]
+}
