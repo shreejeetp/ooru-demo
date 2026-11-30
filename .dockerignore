@@ -1,0 +1,20 @@
+# Keep the build context small: only what `flutter build web` needs.
+.git
+.dart_tool
+build
+.idea
+.vscode
+*.iml
+**/.DS_Store
+coverage
+
+# Native platforms aren't used for the web build.
+android
+ios
+macos
+
+# Not needed in the image.
+test
+tool
+Dockerfile
+docker-compose.yml

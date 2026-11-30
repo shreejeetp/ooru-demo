@@ -12,7 +12,17 @@ flutter run --dart-define=BACKEND=real                      # Real* stubs → cl
 flutter test
 ```
 
-Web demo (release build that keeps the debug tools such as the answer-simulator switch):
+### One command (Docker)
+
+```sh
+docker compose up --build        # → http://localhost:3000  (OORU_PORT=9000 to change)
+```
+
+This builds the web app in a container (Flutter 3.50.1, mock backend, demo tools on) and serves it with nginx. You only need Docker. The first build downloads Flutter and compiles the app, so it takes a while; give Docker at least 4 GB of memory. To build against the real backend stubs, change `BACKEND` in `docker-compose.yml` to `real`.
+
+### Web demo without Docker
+
+A release build that keeps the debug tools, such as the answer-simulator switch:
 
 ```sh
 flutter build web --release --dart-define=DEMO_TOOLS=true

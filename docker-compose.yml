@@ -1,0 +1,19 @@
+# Start the Ooru web demo:
+#   docker compose up --build
+# then open http://localhost:3000 (set OORU_PORT to use another port).
+#
+# The first build downloads Flutter and compiles the app, which takes a
+# while; later builds reuse Docker's cache.
+
+services:
+  web:
+    build:
+      context: .
+      args:
+        FLUTTER_VERSION: "3.50.1"
+        BACKEND: mock
+        DEMO_TOOLS: "true"
+    image: ooru-web:latest
+    ports:
+      - "${OORU_PORT:-3000}:3000"
+    restart: unless-stopped
